@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anthony Garcia · Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Barlow+Condensed:wght@300;400;600;700;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BG LAYERS -->
+  <canvas id="starfield"></canvas>
+  <div class="grid-bg"></div>
+
+  <!-- PLANET DECORATION -->
+  <div class="planet"><div class="ring"></div></div>
+
+  <!-- ORBIT RINGS -->
+  <div class="orbit-ring" style="width:400px;height:400px;left:12%;top:30%;animation-duration:45s;">
+    <div class="orbit-dot"></div>
+  </div>
+  <div class="orbit-ring" style="width:250px;height:250px;left:85%;top:70%;animation-duration:30s;animation-direction:reverse;">
+    <div class="orbit-dot" style="background:var(--nasa-red);box-shadow:0 0 6px var(--nasa-red);"></div>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-logo">AG<span>//</span>Portfolio</div>
+    <ul>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="mission-tag">Mission: Software Engineer · Houston, TX <span class="blink">█</span></div>
+    <h1 class="hero-name">
+      <span class="first">Anthony</span>
+      <span class="last">Garcia</span>
+    </h1>
+    <p class="hero-title">Full-Stack Developer</p>
+    <p class="hero-summary">
+      B.S. Computer Science graduate building production-ready applications with React, Node.js, and PostgreSQL. Three full-stack apps shipped from scratch — real-time systems, measurable outcomes, zero excuses.
+    </p>
+    <div class="hero-ctas">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="#contact" class="btn-ghost">Make Contact</a>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-header">
+      <span class="section-num">01 //</span>
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-category">Languages</div>
+        <div class="skill-list">JavaScript (ES6+) · Python · Java · C/C++ · PHP · R · SQL</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-category">Frontend</div>
+        <div class="skill-list">React · Tailwind CSS · HTML5/CSS3 · REST APIs · Data Visualization</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-category">Backend</div>
+        <div class="skill-list">Node.js · Express.js · JWT Auth · bcrypt · PostgreSQL · MySQL · MongoDB</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-category">Tools & DevOps</div>
+        <div class="skill-list">Git · Docker · GitHub Actions · Postman · Power BI · Tableau · Excel</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-header">
+      <span class="section-num">02 //</span>
+      <h2 class="section-title">Projects</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-inner">
+          <div class="project-year">2025 · MISSION: ACTIVE</div>
+          <h3 class="project-name">NEL Ranked</h3>
+          <div class="project-stack">
+            <span class="tag">React</span><span class="tag">Node.js</span>
+            <span class="tag">PostgreSQL</span><span class="tag">JWT</span>
+          </div>
+          <p class="project-desc">Competitive friend-group ranking platform with real-time player market values, FIFA-style cards, and multi-sport tournament support.</p>
+          <ul class="project-highlights">
+            <li>Real-time leaderboard engine — market values update dynamically after every match across all group members</li>
+            <li>Three tournament formats: single elimination, round robin, ladder — supporting soccer, basketball, chess, FIFA &amp; custom activities</li>
+            <li>Full PostgreSQL schema from scratch (users, groups, tournaments, matches, stats) · deployed on Vercel + Railway</li>
+            <li>Invite-code group system with JWT auth, rivalry tracking, and season reset</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-inner">
+          <div class="project-year">2024 · MISSION: COMPLETE</div>
+          <h3 class="project-name">Volunteer Management System</h3>
+          <div class="project-stack">
+            <span class="tag">Node.js</span><span class="tag">Express</span>
+            <span class="tag">MySQL</span><span class="tag">JavaScript</span>
+          </div>
+          <p class="project-desc">Enterprise-grade volunteer coordination platform with automated reporting, intelligent matching, and hardened security.</p>
+          <ul class="project-highlights">
+            <li>Automated PDF/CSV exports — eliminated manual admin reporting entirely <span class="stat-pill">~100% time saved</span></li>
+            <li>Rewrote filtering logic with structured SQL patterns <span class="stat-pill">+30% match accuracy</span></li>
+            <li>JWT + bcrypt RBAC security with anomaly-detection queries flagging misuse proactively</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-inner">
+          <div class="project-year">2024 · MISSION: COMPLETE</div>
+          <h3 class="project-name">Real-Time Stock Data App</h3>
+          <div class="project-stack">
+            <span class="tag">C#</span><span class="tag">C++</span>
+            <span class="tag">Data Visualization</span><span class="tag">CSV</span>
+          </div>
+          <p class="project-desc">Cross-language data pipeline ingesting large CSV market datasets into a real-time price visualization dashboard with high-frequency refresh.</p>
+          <ul class="project-highlights">
+            <li>Engineered C# + C++ pipeline with error handling maintaining accuracy across malformed inputs</li>
+            <li>Low-latency visualization dashboard with modular architecture designed for live API integration</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-inner">
+          <div class="project-year">2023 · MISSION: COMPLETE</div>
+          <h3 class="project-name">Fuel Quote Pricing App</h3>
+          <div class="project-stack">
+            <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">JavaScript</span>
+          </div>
+          <p class="project-desc">Full-stack web app with a pricing rules engine computing suggested rates from location, history, volume, and margin.</p>
+          <ul class="project-highlights">
+            <li>Pricing engine factoring location, order history, gallons requested, and margin targets</li>
+            <li>Normalized relational schema with server-side validation — zero bad data reaches the database</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-header">
+      <span class="section-num">03 //</span>
+      <h2 class="section-title">Experience</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="exp-card reveal">
+      <div class="exp-header">
+        <div>
+          <div class="exp-title">Operations Coordinator</div>
+          <div class="exp-company">// Mr. Plumber · Channelview, TX</div>
+        </div>
+        <div class="exp-date">May 2021 — Aug 2021</div>
+      </div>
+      <ul class="exp-bullets">
+        <li>Drove a <strong>25% throughput increase</strong> in a high-volume environment by analyzing daily transactional data to re-prioritize schedules and workload allocation</li>
+        <li>Identified data discrepancies across customer records and job transactions through systematic quality checks, escalating risk issues before they impacted operations</li>
+        <li>Produced weekly performance dashboards for leadership that directly informed resource allocation decisions</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-header">
+      <span class="section-num">04 //</span>
+      <h2 class="section-title">Education</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <div class="edu-degree">B.S. Computer Science<br>Minor in Mathematics</div>
+        <div class="edu-school">// University of Houston</div>
+        <div class="edu-date">Houston, TX · May 2025</div>
+        <div class="edu-honors">
+          <span class="honor-tag">GPA: 3.56</span>
+          <span class="honor-tag">Dean's List</span>
+          <span class="honor-tag">Crawford & Hattie Jackson Foundation Scholarship</span>
+        </div>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-degree">A.S. Computer Science</div>
+        <div class="edu-school">// San Jacinto College</div>
+        <div class="edu-date">Pasadena, TX · May 2022</div>
+        <div class="edu-honors">
+          <span class="honor-tag">GPA: 4.0</span>
+          <span class="honor-tag">Dean's List</span>
+          <span class="honor-tag">Phi Theta Kappa · Officer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-tagline">Initiating transmission</div>
+    <h2 class="contact-heading">Let's <span>Build</span><br>Something.</h2>
+    <p style="font-size:0.9rem;color:var(--text-dim);max-width:420px;margin:0 auto;line-height:1.7;">
+      Actively seeking a first full-stack engineering role. If you're building something ambitious, I want to help ship it.
+    </p>
+    <div class="contact-links">
+      <a href="mailto:anthonygarcia.cs@gmail.com" class="contact-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+        anthonygarcia.cs@gmail.com
+      </a>
+      <a href="tel:8329082255" class="contact-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.5 19.79 19.79 0 0 1 1.61 4.9 2 2 0 0 1 3.58 2.72h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        832-908-2255
+      </a>
+      <a href="https://linkedin.com/in/agarcia2k" target="_blank" class="contact-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        linkedin.com/in/agarcia2k
+      </a>
+      <a href="https://github.com/agarcia2k" target="_blank" class="contact-link">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        github.com/agarcia2k
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    &lt;/&gt; Anthony Garcia · Houston, TX · Built with clean code and caffeine · 2025
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
